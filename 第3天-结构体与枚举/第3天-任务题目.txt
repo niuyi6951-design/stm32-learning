@@ -1,0 +1,30 @@
+第3天任务：结构体、枚举、typedef
+日期：2026-12-30 周三
+
+19:30-20:20 学新内容
+韦东山 06-1~06-3 结构体与结构体指针
+
+20:30-21:30 动手练习
+文件：第3天-结构体与枚举.c
+
+TODO 1：定义枚举 enum SensorState
+  STATE_OK、STATE_ALARM、STATE_ERROR
+
+TODO 2：定义结构体 struct SensorData
+  float temperature;
+  float humidity;
+  enum SensorState state;
+  注意：结构体大括号后加分号 };
+
+TODO 3：写函数 sensor_update
+  参数：struct SensorData *s, float temp, float hum
+  用 -> 把温湿度写进结构体
+  温度 > 35 或湿度 > 80：state = STATE_ALARM
+  否则：state = STATE_OK
+
+完成标准
+  三道测试全 PASS
+  能用结构体打包一组数据，并通过指针传给函数修改
+
+21:30-21:50 代码默写
+21:50-22:05 写日志
